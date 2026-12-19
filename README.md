@@ -46,16 +46,10 @@ Students can add companies, record job roles, track application statuses, update
 ```text
 CareerTrack/
 ├── client/
+│   ├── src/
 │   ├── public/
-│   └── src/
-│       ├── assets/
-│       ├── App.jsx
-│       ├── App.css
-│       ├── index.css
-│       └── main.jsx
 │   ├── package.json
-│   └── vite.config.js
-│
+│   └── package-lock.json
 ├── server/
 │   ├── models/
 │   │   └── Application.js
@@ -63,14 +57,28 @@ CareerTrack/
 │   │   └── applicationRoutes.js
 │   ├── .env.example
 │   ├── server.js
-│   └── package.json
+│   ├── package.json
+│   └── package-lock.json
+├── screenshots/
+│   ├── 01-dashboard.png
+│   ├── 02-edit-application.png
+│   └── 03-delete-application.png
 ├── .gitignore
 ├── README.md
-└── screenshots/
-    ├── 01-dashboard.png
-    ├── 02-edit-application.png
-    └── 03-delete-application.png
+└── AI_DEVELOPMENT_LOG.md
 ```
+
+## Screenshots
+
+### Dashboard
+![CareerTrack Dashboard](screenshots/01-dashboard.png)
+
+### Edit Application
+![Edit Application](screenshots/02-edit-application.png)
+
+### Delete Application
+![Delete Application](screenshots/03-delete-application.png)
+
 ## Application Architecture
 
 CareerTrack follows a client-server architecture using the MERN stack.
