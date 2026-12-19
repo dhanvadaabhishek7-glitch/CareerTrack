@@ -12,11 +12,6 @@ function App() {
   const [error, setError] = useState(null)
   const [loading, setLoading] = useState(true)
 
-  // Fetch all applications on load
-  useEffect(() => {
-    fetchApplications()
-  }, [])
-
   const fetchApplications = async () => {
     try {
       setLoading(true)
@@ -34,6 +29,11 @@ function App() {
       setLoading(false)
     }
   }
+
+  // Fetch all applications on load
+  useEffect(() => {
+    fetchApplications()
+  }, [])
 
   const handleAddApplication = async (e) => {
     e.preventDefault()

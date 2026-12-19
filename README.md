@@ -61,14 +61,34 @@ CareerTrack/
 │   │   └── Application.js
 │   ├── routes/
 │   │   └── applicationRoutes.js
+│   ├── .env.example
 │   ├── server.js
 │   └── package.json
-│
-├── .env.example
 ├── .gitignore
-└── README.md
+├── README.md
+└── screenshots/
+    ├── 01-dashboard.png
+    ├── 02-edit-application.png
+    └── 03-delete-application.png
 ```
+## Application Architecture
 
+CareerTrack follows a client-server architecture using the MERN stack.
+
+- React.js provides the user interface and dashboard.
+- Node.js and Express.js handle API requests and application logic.
+- MongoDB Atlas stores placement application data.
+- Mongoose manages database models and validation.
+- REST APIs connect the frontend and backend.
+
+### Application Workflow
+
+1. User enters company, job role, and application status.
+2. React sends an HTTP request to the Express backend.
+3. Express processes the request and interacts with MongoDB.
+4. MongoDB stores or retrieves application data.
+5. The backend returns a JSON response.
+6. React updates the dashboard and application list.
 ## Installation and Setup
 
 ### 1. Clone the repository
@@ -157,6 +177,27 @@ Through this project, I gained practical experience with:
 - Application deadlines and reminders.
 - Improved dashboard analytics.
 
+## Known Limitations
+
+- The application currently does not include user authentication.
+- The API is designed for a single-user demonstration and does not separate data between users.
+- Search, filtering, and application reminders are not implemented.
+- The backend requires a valid MongoDB Atlas connection to run.
+- CORS configuration should be restricted before production deployment.
+
+## AI Development Experience – CodeZero
+
+CodeZero AI IDE was used during the development of CareerTrack to support planning, implementation, and code review.
+
+The following development activities were performed:
+
+1. **Architecture Planning:** Used CodeZero to propose the MERN project folder structure.
+2. **Frontend–Backend Integration:** Used CodeZero to help connect React components with Express REST APIs.
+3. **Code Review:** Used CodeZero to review the project and identify potential bugs, validation improvements, and security considerations.
+
+All AI-generated suggestions were reviewed. Application functionality was independently verified through manual testing.
+
+For detailed prompts, activities, and verification outcomes, see [AI Development Log](AI_DEVELOPMENT_LOG.md).
 ## Author
 
 **Abhishek**
@@ -166,3 +207,4 @@ GitHub: [dhanvadaabhishek7-glitch](https://github.com/dhanvadaabhishek7-glitch)
 ---
 
 This project was developed as a student placement management application using the MERN stack.
+
